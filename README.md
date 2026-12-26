@@ -27,8 +27,8 @@ A high-performance 3D paranormal horror game built for mobile and PC platforms. 
 | Name | Role | Primary Focus |
 | :--- | :--- | :--- |
 | **Vince** | Lead & Gameplay Engineer | Core player controller, touch UI input, interaction framework, story triggers, and sprint coordination. |
-| **Marc** | Multiplayer / Network Engineer | Matchmaking, lobby system, room state sync, session isolation (Single-Player vs. Multi), and latency compensation. |
-| **Christ, Vince, Marc** | Tech Art & Optimization | Mobile URP shaders, dynamic shadow budgets, occlusion culling, draw call batching, and device profiling. |
+| **Marc, Christian** | Multiplayer / Network Engineer | Matchmaking, lobby system, room state sync, session isolation (Single-Player vs. Multi), and latency compensation. |
+| **Christ, Vince, Marc, Christian** | Tech Art & Optimization | Mobile URP shaders, dynamic shadow budgets, occlusion culling, draw call batching, and device profiling. |
 | **Christian, Christ** | 3D Generalist & Animator | Modular environment kits, narrative props, entity/survivor models, and rigging/animations. |
 | **Christian, Christ** | Level Design & Audio | Level layout, scare pacing, story trigger sequences, spatial 3D audio cues, and HUD UX. |
 
