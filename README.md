@@ -1,14 +1,40 @@
-# Paranormal Investigation (Working Title)
+# Damsel in Distress (Working Title)
 
-A high-performance 3D paranormal horror game built for mobile and PC platforms. The game features both a narrative-driven **Single-Player Story Campaign** and an intense **Co-op Multiplayer Investigation Mode**, built on a unified networking and gameplay architecture.
+*Not everyone who cries for help wants to be saved.*
 
----
+Damsel in Distress is a first-person 3D psychological survival horror game developed in Unity for PC and mobile platforms. The game combines narrative-driven horror, paranormal investigation, environmental storytelling, puzzle-solving, and cooperative multiplayer gameplay.
+
+## Story Premise
+
+After receiving a mysterious, distorted voicemail from his missing fiancée, Madeline, Arthur enters the abandoned Blackwood Estate in a desperate attempt to rescue her.
+
+As he ventures deeper into the mansion, disturbing encounters and forgotten secrets force him to question whether the person he is searching for truly needs saving.
 
 ## Game Modes
 
-* **Single-Player (Story Campaign):** A narrative-driven investigation featuring scripted paranormal phenomena, environmental storytelling, puzzle-solving, and entity evasion.
-* **Co-op Multiplayer (Investigation Ops):** 2–4 players cooperate in procedural investigation contracts, coordinating specialized equipment to identify entities, gather evidence, and survive hostile hunts.
-* **Architectural Principle:** Story Mode executes on the same Photon Fusion game loop as multiplayer (configured as a private single-client session with full local authority). All tools, entity interactions, and mechanics share a single, unified codebase.
+- **Single-Player (Story Campaign):** A narrative-driven psychological horror experience featuring scripted paranormal phenomena, environmental storytelling, puzzle-solving, entity evasion, and multiple endings.
+
+- **Co-op Multiplayer (Investigation Ops):** A 2–4 player cooperative paranormal investigation experience featuring specialized equipment, evidence collection, dynamic entity encounters, and survival-based objectives.
+
+## Technical Architecture
+
+Both game modes are designed around a unified gameplay architecture using Unity and Photon Fusion, allowing shared player mechanics, entity interactions, equipment, and gameplay systems.
+
+## Development Roadmap
+
+- [x] Phase 1 — Multiplayer Foundation
+- [ ] Phase 2 — Player Mechanics
+- [ ] Phase 3 — Game Design & Environment
+- [ ] Phase 4 — Paranormal Gameplay & AI
+- [ ] Phase 5 — 3D Characters & Assets
+- [ ] Phase 6 — UI, Audio & Atmosphere
+- [ ] Phase 7 — Optimization & Deployment
+
+## Current Development Status
+
+The core multiplayer foundation has been implemented and successfully tested with two players. Development will continue with first-person player mechanics and the initial playable prototype of Blackwood Estate.
+
+**Status:** Early development / Multiplayer prototype.
 
 ---
 
